@@ -123,32 +123,51 @@ ai-assisted-integration-platform/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/ai-assisted-integration-platform.git
+git clone https://github.com/kpzxxx/ai-assisted-integration-platform.git
 cd ai-assisted-integration-platform
 ```
 
-### Create Environment File
+### Create a Virtual Environment
 
 ```bash
-cp .env.example .env
+python3 -m venv .venv
 ```
 
-### Start Services
+### Activate the Virtual Environment
+
+mac OS / Linux
 
 ```bash
-docker compose up -d
+source .venv/bin/activate
 ```
 
-### Run Application
+Windows
+
+```powershell
+.venv\Scripts\activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the Application
 
 ```bash
 uvicorn app.main:app --reload
 ```
 
-API documentation:
+The API will be available at:
 
-```text
-http://localhost:8000/docs
+```
+http://127.0.0.1:8000
+```
+Swagger UI:
+
+```
+http://127.0.0.1:8000/docs
 ```
 
 ---
