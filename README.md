@@ -185,29 +185,47 @@ http://127.0.0.1:8000/docs
 ## 8. Roadmap
 
 ### ✅ Phase 1 - Core Platform (Completed)
-- [x] FastAPI setup
-- [x] health endpoint
-- [x] event ingestion API
+- [x] FastAPI backend
 - [x] PostgreSQL persistence
-- [x] Docker Compose
+- [x] Docker Compose environment
+- [x] event ingestion
 
-### 🚧 Phase 2 - Reliable Event Processing (In progress)
-- [ ] async worker
-- [ ] retry handling
-- [ ] DLQ support
-- [ ] event lifecycle tracking
+### 🚧 Phase 2 - LLM Integration (In progress)
+- [ ] LLM API integration
+- [ ] Prompt engineering and structured outputs
+- [ ] AI-assisted schema mapping
+- [ ] AI-assisted error diagnostics
 
-### 🤖 Phase 3 - LLM Integration
-- [ ] OpenAI integration
-- [ ] AI field mapping
-- [ ] AI diagnostics
-- [ ] AI onboarding assistant
+### 🤖 Phase 3 - Tool Calling & MCP
+- [ ] LLM function calling
+- [ ] Tool definition and execution
+- [ ] MCP server implementation
+- [ ] External system integration
 
-### 🚀 Phase 4 - Production Readiness
-- [ ] observability
+### 🚀 Phase 4 - Retrival-Augmented Generation (RAG)
+- [ ] Document ingestion and chunking
+- [ ] Embeddings and vector search
+- [ ] Context retrieval
+- [ ] API documentation knowledge base
+
+### 🚀 Phase 5 - AI Agents & Workflow Automation
+- [ ] Agent orchestration
+- [ ] Multi-step workflows
+- [ ] State management
+- [ ] Human-in-the-loop approval
+
+### 🚀 Phase 6 - Reliability & Evaluation
+- [ ] LLM evaluation
+- [ ] Prompt injection protection
+- [ ] Reliable event processing
+- [ ] Retry mechanisms and dead-letter queues
+- [ ] Cost and latency monitoring
+
+### 🚀 Phase 7 - Production Readiness
+- [ ] Authentication and authorization
+- [ ] Observability
 - [ ] CI/CD
-- [ ] Kubernetes deployment
-- [ ] OpenTelemetry tracing
+- [ ] Cloud deployment
 
 ---
 
